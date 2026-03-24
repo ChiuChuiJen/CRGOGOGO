@@ -1,0 +1,5 @@
+{
+  "name": "CR Securities Exchange Simulation",
+  "description": "A high-fidelity stock market simulation dashboard featuring a Weighted Index starting at 5000, dynamic constituent rebalancing based on volume, and random market events.",
+  "requestFramePermissions": []
+}
